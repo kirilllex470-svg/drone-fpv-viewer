@@ -27,7 +27,7 @@ import java.util.concurrent.TimeUnit
 class MainActivity : AppCompatActivity(), SurfaceHolder.Callback {
 
     private val droneHost = "192.168." + "4.50"
-    private val groundUrl = "http://" + "192.168." + "4.1/"
+    private val groundUrl = "http://" + "192.168." + "4.2/"
     private val cmdPort = 5601
     private val videoPort = 5600
 
