@@ -118,7 +118,7 @@ class MainActivity : AppCompatActivity(), SurfaceHolder.Callback {
 
     override fun surfaceCreated(holder: SurfaceHolder) {
         try {
-            val fmt = MediaFormat.createVideoFormat("video/avc", 1280, 720)
+           val fmt = MediaFormat.createVideoFormat("video/avc", 1920, 1080)
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
                 fmt.setInteger(MediaFormat.KEY_LOW_LATENCY, 1)
             }
